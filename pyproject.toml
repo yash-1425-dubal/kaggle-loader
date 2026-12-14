@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kaggle-loader"
+version = "0.1.0"
+description = "Reusable Kaggle dataset and competition loader"
+requires-python = ">=3.9"
+dependencies = [
+    "kaggle",
+    "pandas"
+]
+
+[tool.setuptools]
+py-modules = ["kaggle_loader"]
